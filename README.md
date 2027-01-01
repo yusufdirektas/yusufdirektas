@@ -48,8 +48,6 @@ currently_learning:
 passions:
   - "💻 PC Hardware Building"
   - "🎮 PC Gaming"
-  - "⚽ Football"
-  - "📱 Social Media Dynamics & Digital Trends"
 ```
 
 ---
