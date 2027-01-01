@@ -63,40 +63,17 @@ passions:
 
 ## 🚀 Featured Projects
 
-> Most of my repositories are private (client work and products in progress). Each project below has a public case study on [yusufsaitdirektas.com](https://yusufsaitdirektas.com/en/projects).
-
-### Products
+> Most of my repositories are private (client work and products in progress), so each project links to its public case study on [yusufsaitdirektas.com](https://yusufsaitdirektas.com/en/projects).
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **Sinefil** | Social film platform: personal archive and ratings, follows and activity feed, real-time messaging, AI recommendations, queued bulk import from TMDB. 300+ PHPUnit and 60+ Playwright E2E tests in CI. | Laravel 12 · PHP 8.4 · MySQL · Redis · Reverb · Alpine.js · Gemini API | [Live](https://sinefil.com.tr) · [Case study](https://yusufsaitdirektas.com/en/projects/movie-tracker) |
-| **Stokvera** | Multi-tenant stock tracking for shops that sell by weight. Row-level tenant isolation, three roles, tablet- and phone-first screens. | Laravel 12 · Filament 4 · MySQL · Docker | [Live](https://stokvera.com) · [Case study](https://yusufsaitdirektas.com/en/projects/stokvera) |
-| **CVCrew** | Multi-agent career copilot: Claude agents scan a CV for ATS fit, match it to a job post, strengthen bullets and run a mock interview, streaming progress over WebSocket. In development. | Python · FastAPI · PostgreSQL · Redis · Anthropic SDK · Next.js | [Case study](https://yusufsaitdirektas.com/en/projects/cvcrew) |
-| **Kefe** | A currency converter that gives meaning, not just a number: a balance-scale view of the rate, real-world equivalents with cited sources, and a "what if" time machine on the ECB archive. | Next.js · TypeScript · Tailwind CSS · Vitest · Playwright | [Case study](https://yusufsaitdirektas.com/en/projects/kefe) |
-| **Baitless** | Consent-based phishing-awareness and simulation platform, KVKK-aware by design: submitted credentials are never stored, every drill ends in training. | Laravel · Livewire · Fortify · PostgreSQL · Horizon | [Case study](https://yusufsaitdirektas.com/en/projects/baitless) |
+| **Sinefil** | Social film platform I have been building solo since February 2026: personal archive and ratings, follows and activity feed, real-time messaging, AI recommendations and queued bulk import from TMDB. 300+ PHPUnit and 60+ Playwright E2E tests in CI. | Laravel 12 · PHP 8.4 · MySQL · Redis · Reverb · Alpine.js · Gemini API | [Live](https://sinefil.com.tr) · [Case study](https://yusufsaitdirektas.com/en/projects/movie-tracker) |
+| **Stokvera** | Multi-tenant stock tracking for shops that sell by weight; the first customer is an ice cream maker. Row-level tenant isolation, three roles, tablet- and phone-first screens, 90+ Pest tests. | Laravel 12 · Filament 4 · MySQL · Docker | [Live](https://stokvera.com) · [Case study](https://yusufsaitdirektas.com/en/projects/stokvera) |
+| **Kitchen & furniture showroom** <br/> <sub>client work</sub> | Corporate site with a role-based admin panel, a 3D kitchen planner and a cart that sends the order as a ready WhatsApp message. Static pages rebuilt from the panel, content validated before every publish, 250+ tests. | Next.js · React · TypeScript · Three.js · Cloudflare Workers | [Case study](https://yusufsaitdirektas.com/en/projects/kitchen-showroom) |
+| **Ekosistem** | Orchestrator that runs Claude Code, Codex, Gemini and Ollama as one team: splits a job into steps, routes each to the best tool and model, tracks quotas and keeps a scorecard of past results. 120+ tests. | Node.js · Claude Code · Codex · Gemini · Ollama | [Case study](https://yusufsaitdirektas.com/en/projects/ekosistem) |
+| **yusufsaitdirektas.com** | My portfolio: one persistent WebGL canvas, a text decode engine and scroll choreography, in Turkish and English. | Next.js · TypeScript · React Three Fiber · GLSL · GSAP | [Live](https://yusufsaitdirektas.com) · [Case study](https://yusufsaitdirektas.com/en/projects/yusufsaitdirektas) |
 
-### AI & Developer Tools
-
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **Ekosistem** | Orchestrator that runs Claude Code, Codex, Gemini and Ollama as one team: splits a job into steps, routes each to the best tool and model, tracks quotas and keeps a scorecard. | Node.js · Claude Code · Codex · Gemini · Ollama | [Case study](https://yusufsaitdirektas.com/en/projects/ekosistem) |
-| **Customer Finder** | Local lead finder for freelancing: collects a region's businesses from Google Places, audits their websites and ranks them with a rule-based score. 400+ tests. | TypeScript · Node.js · SQLite · Google Places API | [Case study](https://yusufsaitdirektas.com/en/projects/customer-finder) |
-
-### Client Work
-
-Written up without business names, as on my portfolio.
-
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **Kitchen & furniture showroom** | Corporate site with a role-based admin panel, a 3D kitchen planner and a cart that sends the order as a ready WhatsApp message. 250+ tests. | Next.js · React · TypeScript · Three.js · Cloudflare Workers | [Case study](https://yusufsaitdirektas.com/en/projects/kitchen-showroom) |
-| **Optician** | Static site built on a "Clarity" concept: images sharpen under a WebGL lens, with full fallbacks for no WebGL, reduced motion and no JavaScript. | Astro · TypeScript · OGL · GSAP · Playwright | [Case study](https://yusufsaitdirektas.com/en/projects/optician) |
-| **Dessert café** | Scroll-driven, single-page brand experience in five scenes with no animation library; WCAG 2.2 AA checked with axe. | Next.js · TypeScript · Web Animations API · Playwright · Cloudflare | [Case study](https://yusufsaitdirektas.com/en/projects/dessert-cafe) |
-
-### Also
-
-- **[yusufsaitdirektas.com](https://yusufsaitdirektas.com)** — my portfolio: one persistent WebGL canvas, a text decode engine and scroll choreography (Next.js, React Three Fiber, GLSL, GSAP). [Case study](https://yusufsaitdirektas.com/en/projects/yusufsaitdirektas)
-- **[laravel-havadurumu](https://github.com/yusufdirektas/laravel-havadurumu)** — my first Laravel project: a weather app that reskins itself to match the weather and time of day.
-- **[bouquet](https://github.com/yusufdirektas/bouquet)** — a virtual bouquet gift page.
+Smaller client sites, tools and experiments are on the [projects page](https://yusufsaitdirektas.com/en/projects).
 
 ---
 
