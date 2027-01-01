@@ -65,15 +65,32 @@ passions:
 
 > Most of my repositories are private (client work and products in progress), so each project links to its public case study on [yusufsaitdirektas.com](https://yusufsaitdirektas.com/en/projects).
 
+### Products
+
 | Project | What it does | Stack | Links |
 |---|---|---|---|
 | **Sinefil** | Social film platform I have been building solo since February 2026: personal archive and ratings, follows and activity feed, real-time messaging, AI recommendations and queued bulk import from TMDB. 300+ PHPUnit and 60+ Playwright E2E tests in CI. | Laravel 12 · PHP 8.4 · MySQL · Redis · Reverb · Alpine.js · Gemini API | [Live](https://sinefil.com.tr) · [Case study](https://yusufsaitdirektas.com/en/projects/movie-tracker) |
 | **Stokvera** | Multi-tenant stock tracking for shops that sell by weight; the first customer is an ice cream maker. Row-level tenant isolation, three roles, tablet- and phone-first screens, 90+ Pest tests. | Laravel 12 · Filament 4 · MySQL · Docker | [Live](https://stokvera.com) · [Case study](https://yusufsaitdirektas.com/en/projects/stokvera) |
-| **Kitchen & furniture showroom** <br/> <sub>client work</sub> | Corporate site with a role-based admin panel, a 3D kitchen planner and a cart that sends the order as a ready WhatsApp message. Static pages rebuilt from the panel, content validated before every publish, 250+ tests. | Next.js · React · TypeScript · Three.js · Cloudflare Workers | [Case study](https://yusufsaitdirektas.com/en/projects/kitchen-showroom) |
-| **Ekosistem** | Orchestrator that runs Claude Code, Codex, Gemini and Ollama as one team: splits a job into steps, routes each to the best tool and model, tracks quotas and keeps a scorecard of past results. 120+ tests. | Node.js · Claude Code · Codex · Gemini · Ollama | [Case study](https://yusufsaitdirektas.com/en/projects/ekosistem) |
+| **CVCrew** | Multi-agent career copilot: Claude agents scan a CV for ATS fit, match it to a job post, strengthen bullets and run a mock interview, streaming progress over WebSocket. In development. | Python · FastAPI · PostgreSQL · Redis · Anthropic SDK · Next.js | [Case study](https://yusufsaitdirektas.com/en/projects/cvcrew) |
+| **Baitless** | Consent-based phishing-awareness and simulation platform, KVKK-aware by design: submitted credentials are never stored and every drill ends in training. 75+ tests. | Laravel · Livewire · Fortify · PostgreSQL · Horizon | [Case study](https://yusufsaitdirektas.com/en/projects/baitless) |
 | **yusufsaitdirektas.com** | My portfolio: one persistent WebGL canvas, a text decode engine and scroll choreography, in Turkish and English. | Next.js · TypeScript · React Three Fiber · GLSL · GSAP | [Live](https://yusufsaitdirektas.com) · [Case study](https://yusufsaitdirektas.com/en/projects/yusufsaitdirektas) |
 
-Smaller client sites, tools and experiments are on the [projects page](https://yusufsaitdirektas.com/en/projects).
+### AI & Developer Tools
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Ekosistem** | Orchestrator that runs Claude Code, Codex, Gemini and Ollama as one team: splits a job into steps, routes each to the best tool and model, tracks quotas and keeps a scorecard of past results. 120+ tests. | Node.js · Claude Code · Codex · Gemini · Ollama | [Case study](https://yusufsaitdirektas.com/en/projects/ekosistem) |
+| **Customer Finder** | Local lead finder for freelancing: collects a region's businesses from Google Places, audits their websites and ranks them with a rule-based score. 400+ tests. | TypeScript · Node.js · SQLite · Google Places API | [Case study](https://yusufsaitdirektas.com/en/projects/customer-finder) |
+
+### Client Work
+
+Written up without business names, as on my portfolio.
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **Kitchen & furniture showroom** | Corporate site with a role-based admin panel, a 3D kitchen planner and a cart that sends the order as a ready WhatsApp message. Static pages rebuilt from the panel, content validated before every publish, 250+ tests. | Next.js · React · TypeScript · Three.js · Cloudflare Workers | [Case study](https://yusufsaitdirektas.com/en/projects/kitchen-showroom) |
+| **Optician** | Static site built on a "Clarity" concept: images sharpen under a WebGL lens, with full fallbacks for no WebGL, reduced motion and no JavaScript. | Astro · TypeScript · OGL · GSAP · Playwright | [Case study](https://yusufsaitdirektas.com/en/projects/optician) |
+| **Dessert café** | Scroll-driven, single-page brand experience in five scenes with no animation library; WCAG 2.2 AA checked with axe. | Next.js · TypeScript · Web Animations API · Playwright · Cloudflare | [Case study](https://yusufsaitdirektas.com/en/projects/dessert-cafe) |
 
 ---
 
